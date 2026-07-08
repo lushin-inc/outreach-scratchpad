@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outreach</title>
+<style>
+  :root{
+    --ink:#1a2233; --muted:#5b6472; --line:#e4e7ec; --bg:#f6f7f9;
+    --brand:#c8102e; --brand-dk:#8f0c20; --ok:#1f9d55; --card:#ffffff;
+    --chip:#eef1f5; --gold:#b8860b;
+  }
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       margin:0;background:var(--bg);color:var(--ink);line-height:1.5;}
+  .wrap{max-width:900px;margin:0 auto;padding:28px 20px 90px;}
+  header h1{font-size:26px;margin:0 0 4px;}
+  header .sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  .banner{background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+          border-radius:10px;padding:14px 16px;margin-bottom:16px;font-size:14px;}
+  .banner b{color:var(--brand-dk);}
+  .note{background:#fff8ec;border:1px solid #f0e2c0;border-radius:10px;padding:12px 15px;
+        font-size:13px;color:#5b4a22;margin-bottom:18px;}
+  .progress{position:sticky;top:0;background:var(--bg);padding:10px 0 12px;z-index:5;}
+  .bar{height:9px;background:#e2e6ea;border-radius:999px;overflow:hidden;}
+  .bar>i{display:block;height:100%;width:0;background:var(--ok);transition:width .25s;}
+  .pct{font-size:12px;color:var(--muted);margin-top:4px;}
+  h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--brand-dk);
+     margin:28px 0 4px;}
+  h2 span{color:var(--muted);text-transform:none;letter-spacing:0;font-weight:400;font-size:13px;}
+  .goal{font-size:13px;color:var(--muted);margin:0 0 8px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+        padding:13px 15px;margin:10px 0;box-shadow:0 1px 2px rgba(16,24,40,.04);}
+  .card.hot{border-left:4px solid var(--gold);}
+  .card.done{opacity:.5;}
+  .row{display:flex;gap:12px;align-items:flex-start;}
+  .row input[type=checkbox]{width:20px;height:20px;margin-top:2px;flex:none;cursor:pointer;accent-color:var(--ok);}
+  .who{font-weight:650;font-size:15.5px;}
+  .rank{color:var(--muted);font-weight:600;font-size:13px;margin-right:2px;}
+  .meta{color:var(--muted);font-size:12.5px;margin:1px 0 6px;}
+  .chip{display:inline-block;background:var(--chip);color:#39424f;border-radius:6px;
+        font-size:11px;padding:2px 8px;margin:0 4px 4px 0;font-weight:600;}
+  .chip.hot{background:#fdf3d6;color:var(--gold);}
+  .chip.sig{background:#e6f4ec;color:#1f7a44;}
+  .chip.tie{background:#e8eefc;color:#2a4bab;}
+  .why{font-size:13px;color:#39424f;margin:2px 0 8px;}
+  .msgbox{position:relative;background:#fbfcfd;border:1px dashed #cfd5dd;border-radius:8px;
+          padding:10px 12px 10px;font-size:13px;white-space:pre-wrap;color:#26303f;}
+  .copy{position:absolute;top:8px;right:8px;border:none;background:var(--ink);color:#fff;
+        font-size:11px;font-weight:600;padding:5px 10px;border-radius:6px;cursor:pointer;}
+  .copy:hover{background:#000;}
+  .copy.copied{background:var(--ok);}
+  .tag{font-size:12px;color:var(--muted);font-weight:600;}
+  .skip{font-size:12.5px;color:var(--muted);}
+  footer{margin-top:34px;font-size:12px;color:var(--muted);text-align:center;}
+  .reset{background:none;border:1px solid var(--line);color:var(--muted);font-size:12px;
+         padding:6px 12px;border-radius:6px;cursor:pointer;}
+  details summary{cursor:pointer;font-size:13px;color:var(--brand-dk);font-weight:600;margin:6px 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Outreach</h1>
+  </header>
+
+  <div class="progress">
+    <div class="bar"><i id="fill"></i></div>
+    <div class="pct"><span id="pctnum">0</span>% · <span id="left">0</span> of your target 10 sent — check as you go</div>
+  </div>
+
+  <h2>1 · Reconnect with old LS clients <span>· these are people you closed. Pick 5.</span></h2>
+  <div class="goal">Ranked strongest first. Each message already references the specific deal so it lands as "I remember you," not spam.</div>
+
+  <div class="card hot" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">1.</span>Shawn Boehme — PanTerra Networks</div>
+      <div class="meta">You closed PanTerra (2019) · ran their enterprise-AE campaign · one of your best sales · 18 threads</div>
+      <span class="chip hot">🔥 Active intent: Professional Development</span><span class="chip">Best sale</span>
+      <div class="why">You called him one of your all-time best clients — and PanTerra is showing training intent right now. This is the single strongest door on the list. Open it first.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Shawn — Dan Faber here, going back to the LinkedSelling days when we ran your PanTerra campaign for the enterprise-AE seat. I've been reconnecting with people from back then and you were genuinely one of my favorite clients to work with. I'm coaching sales teams full-time now at Lushin. No pitch — I'd love to catch up and hear how PanTerra's doing. Got 15 minutes in the next couple weeks?</div>
+    </div></div>
+  </div>
+
+  <div class="card hot" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">2.</span>Justin Singletary — Fulfillment.com</div>
+      <div class="meta">You closed Fulfillment.com (2019) · 16 threads</div>
+      <span class="chip hot">🔥 Active intent: Coaching &amp; Mentoring</span><span class="chip">Closed client</span>
+      <div class="why">Best signal on the board — a past client actively researching coaching <i>right now.</i> Lead with this one.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Justin — Dan Faber here, going back to the LinkedSelling days when we ran Fulfillment.com's campaigns. You crossed my mind and I realized it's been way too long. I'm coaching sales teams full-time now at Lushin. No pitch — I'd genuinely like to reconnect and hear how things are going on your end. Worth 15 minutes in the next couple weeks?</div>
+    </div></div>
+  </div>
+
+  <div class="card hot" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">3.</span>Nathalie O'Laughlin — Helios HR</div>
+      <div class="meta">You closed Helios HR (2019) · 28 threads · Kim Moshlak (Principal Consultant) also connected + likely responds by email</div>
+      <span class="chip hot">🔥 Active intent: Certificate Programs</span><span class="chip">Closed client</span>
+      <div class="why">Second hot overlap — closed client now showing training intent. If Nathalie's moved on, Kim Moshlak is your backup in the door.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Nathalie — Dan Faber here, from the LinkedSelling days when we ran your campaigns at Helios. You popped into my head this week and I realized we're long overdue. I'm coaching sales and leadership teams now at Lushin. Would love to catch up and hear how Helios is doing — got 15 minutes in the next week or two?</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">4.</span>Mark Netherland — President, Martek Automation</div>
+      <div class="meta">You closed Martek (2020) · still President, same company · still connected on LinkedIn</div>
+      <span class="chip sig">Decision-maker</span><span class="chip">Closed client</span>
+      <div class="why">Owner-level, same seat, warm. Nothing's changed except it's been a few years — easy re-open.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Mark — Dan Faber here. We worked together back when I was at LinkedSelling running Martek's campaigns. Good to see you're still leading the ship. I'm coaching sales teams full-time now at Lushin, and you came to mind. No agenda — just overdue to reconnect. Free for 15 minutes sometime soon?</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">5.</span>Sean Ogar — CEO &amp; Co-founder, Big Chalk</div>
+      <div class="meta">You closed Big Chalk Analytics (2020) · still CEO · 13 threads</div>
+      <span class="chip sig">CEO</span><span class="chip">Closed client</span>
+      <div class="why">He signed the same day he called your reference — decisive buyer, still running the company.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Sean — Dan Faber, going back to the campaign we ran for Big Chalk at LinkedSelling (you signed the same day you spoke to that reference — I still remember). It's been too long. I'm coaching sales teams now at Lushin. Would genuinely love to hear how Big Chalk has grown. Got 15 minutes?</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">6.</span>Adam Collings — VP Revenue Operations, Redi Group</div>
+      <div class="meta">You closed him at Listen Technologies (2019) · 41 threads · now runs Revenue Ops elsewhere</div>
+      <span class="chip sig">Now a rev-ops buyer</span><span class="chip">Closed client</span>
+      <div class="why">He was obsessed with filling reps' calendars back then — now he owns Revenue Operations at a new shop. Perfect persona, warm history.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Adam — Dan Faber here. We worked together on the Listen Technologies campaigns back in my LinkedSelling days — you were laser-focused on filling reps' calendars. Saw you're running Revenue Operations at Redi Group now, which is squarely the world I'm in these days coaching sales teams at Lushin. Worth catching up? 15 minutes whenever's good.</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">7.</span>DJ Monzyk — VP Marketing, KETIV Technologies</div>
+      <div class="meta">You closed him at KBMax (2019) · 28 threads · now VP of Marketing</div>
+      <span class="chip sig">VP-level</span><span class="chip">Closed client</span>
+      <div class="why">Moved up to VP of Marketing — sits right next to the sales team that needs you.</div>
+      <div class="msgbox"><button class="copy">Copy</button>DJ — Dan Faber, from the KBMax campaign back in my LinkedSelling days. Saw you're VP of Marketing at KETIV now — congrats. I'm coaching sales teams at Lushin these days and you came to mind. Would be great to reconnect. Got 15 minutes soon?</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">8.</span>Joel Andersen — Tier 4 Advisors</div>
+      <div class="meta">You closed Tier 4 (2019) · 43 threads · Inc 5000, Atlanta, aggressive-growth firm</div>
+      <span class="chip sig">Growth company</span><span class="chip">Closed client</span>
+      <div class="why">Told you he wanted to "throw fuel on the fire." Growth-minded owners are ideal coaching clients.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Joel — Dan Faber here, going back to our LinkedSelling work on Tier 4. You told me then you were "throwing fuel on the fire" — it always stuck with me. I'm coaching sales teams full-time now at Lushin. Curious how the growth has played out. Worth 15 minutes?</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">9.</span>Michael Romeri — Analytics2Go</div>
+      <div class="meta">You closed Analytics2Go (2019) · 48 threads · ran a second campaign = happy client</div>
+      <span class="chip sig">Repeat buyer</span><span class="chip">Closed client</span>
+      <div class="why">He liked the first campaign enough to run a second one. Proven he'll say yes to you.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Michael — Dan Faber, from the Analytics2Go campaigns at LinkedSelling (you liked the first enough to run a second — that meant a lot). Been too long. I'm coaching sales teams now at Lushin. Would love to reconnect and hear what you're building these days. 15 minutes?</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">10.</span>Eric Lealos — Managing Partner, Quantified Mechanix</div>
+      <div class="meta">You closed QM (2020) · 42 threads · still there · likely responds by email</div>
+      <span class="chip sig">Managing Partner</span><span class="chip">Closed client</span>
+      <div class="why">Your original QM contact (Andrew Mullin) is now a small-town mayor — pivot to Eric, who still runs the business.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Eric — Dan Faber here, going back to the Quantified Mechanix / IBM-partner campaign in my LinkedSelling days. You came to mind this week. I'm coaching sales teams full-time at Lushin now. Would be great to reconnect and hear how QM's doing. Free for 15?</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">11.</span>Justin Hales — GreenRock Consulting</div>
+      <div class="meta">You closed GreenRock (2018) · EO member (well-networked owner)</div>
+      <span class="chip tie">EO network</span><span class="chip">Closed client</span>
+      <div class="why">Took several brainstorming sessions to close — he's a relationship guy, and EO members refer other owners.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Justin — Dan Faber here, from the GreenRock campaign in my LinkedSelling days (took us a few brainstorming sessions to get there — worth it). I'm coaching sales teams full-time now at Lushin. Would love to reconnect and hear how the consulting's going. 15 minutes?</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">12.</span>Bourdon Wooten — VP BD, Zachry Associates</div>
+      <div class="meta">You closed Zachry (2018) · 13 threads · your first-ever LinkedIn Ads client · CEO H C Zachry also reachable</div>
+      <span class="chip tie">First LI Ads client</span><span class="chip">Closed client</span>
+      <div class="why">Sentimental + solid: your first ads client ever. A "you were my first" opener is a warm door.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Bourdon — Dan Faber (yes, I still remember: "Bird-On" 😄). Going back to the Zachry campaign — you were my first-ever LinkedIn Ads client and I never forgot it. I'm coaching sales teams now at Lushin. Would be great to reconnect. Got 15 minutes?</div>
+    </div></div>
+  </div>
+
+  <details>
+    <summary>Probably skip these (still in the data, but weaker) ▾</summary>
+    <div class="skip" style="padding:6px 2px 2px;">
+      • <b>Andrew Mullin (Quantified Mechanix)</b> — now Mayor of Wayzata; not a buyer anymore. Great referral source, not a pitch.<br>
+      • <b>Kate Gaudet (ex-Elite Digital)</b> — the single deepest thread (237 emails); holding for a pure referral ask rather than a reconnect.<br>
+      • <b>Ryan Cruise (Cruise Digital, Canada)</b> — small, went quiet after early 2020.<br>
+      • <b>Philip Byrd (Object Computing)</b> — still there + LinkedSelling-tagged, but a support specialist, not a decision-maker. Friendly reconnect only.<br>
+      • <b>Martek's "Identopia" and one-off names</b> — thin email history, cold.
+    </div>
+  </details>
+
+  <h2>2 · Warm-intro asks <span>· message people you know, ask who THEY can introduce you to. Pick 5.</span></h2>
+  <div class="goal">Pulled from your LinkedIn "Tag" column (how you know each). 🔥 = they're also showing sales-coaching intent themselves. Tie chips show your connection.</div>
+
+  <div class="card hot" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">1.</span>Tony Steiner — National VP, Cardinal Health</div>
+      <div class="meta">Belmont</div>
+      <span class="chip hot">🔥 Sales Coaching + Mgmt intent</span><span class="chip tie">Belmont</span>
+      <div class="why">A senior exec who's literally showing coaching intent himself — and knows a wall of sales leaders.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Tony — Belmont hello, it's been too long. You've built a serious career at Cardinal Health and sit near a lot of sales leaders. I'm growing my coaching practice at Lushin, and my best clients come through people who know me. Anyone in your network — a sales leader or owner frustrated with their team's numbers — you'd feel good introducing me to? Happy to send a blurb you can just forward. Let's catch up regardless.</div>
+    </div></div>
+  </div>
+
+  <div class="card hot" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">2.</span>Ashley Goodman — Client Director, AHEAD</div>
+      <div class="meta">Aptera</div>
+      <span class="chip hot">🔥 Sales Coaching intent</span><span class="chip sig">Likely responds (mobile)</span><span class="chip tie">Aptera</span>
+      <div class="why">Showing intent + flagged as likely to engage. High-probability yes.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Ashley — it's been a while since the Aptera days! Hope AHEAD's treating you well. I'm coaching sales teams full-time at Lushin now, and referrals from people who know my work are gold. Anyone in your world — a sales leader or owner grinding on their numbers — you'd be comfortable connecting me with? I'll make it easy with a quick blurb. Would love to catch up too.</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">3.</span>Tucker Moore — Partner, Concierge Capital Advisory</div>
+      <div class="meta">Belmont</div>
+      <span class="chip sig">Knows owners/CEOs</span><span class="chip tie">Belmont</span>
+      <div class="why">Capital advisory = a rolodex of business owners with money and sales teams.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Tucker — Belmont hello, it's been too long. You sit in front of more business owners than just about anyone I know, so I wanted to ask: I'm building my sales-coaching practice at Lushin, and I'd love an intro to anyone in your network whose team's sales results are keeping them up at night. Happy to send a blurb you can pass along. Let's also grab time to actually catch up.</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">4.</span>Max Donaldson — VP of Sales, Interlink Cloud Advisors</div>
+      <div class="meta">Belmont</div>
+      <span class="chip sig">Sales leader → peers</span><span class="chip tie">Belmont</span>
+      <div class="why">A VP of Sales knows other sales leaders — the exact peer group that hires coaches.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Max — Belmont hello, it's been a minute. As a fellow sales guy you'll get this instantly: I'm coaching sales teams full-time at Lushin now, and the best referrals come from people who live in the world I serve. Anyone in your network — another sales leader or owner wrestling with their team's numbers — you'd feel good introducing me to? I'll send something you can just forward. Let's catch up soon regardless.</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">5.</span>Kyle Sapp — Area VP of Sales, Xima Software</div>
+      <div class="meta">Belmont</div>
+      <span class="chip sig">Sales leader</span><span class="chip tie">Belmont</span>
+      <div class="why">Another sales VP in your Belmont circle — same peer-referral logic as Max.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Kyle — Belmont hello! As a fellow sales guy you'll get this fast: I'm coaching sales teams full-time at Lushin now, and the best referrals come from people who live in this world. Anyone in your network — another sales leader or owner wrestling with team performance — you'd introduce me to? Short blurb you can forward, and let's catch up soon.</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">6.</span>Matt Lee — Co-Founder, Strategy Collective</div>
+      <div class="meta">Belmont</div>
+      <span class="chip sig">Consultancy network</span><span class="chip tie">Belmont</span>
+      <div class="why">Runs a consultancy — overlaps constantly with companies that need what you do.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Matt — Belmont hello. I've been meaning to reconnect. You work with a lot of companies through Strategy Collective, so I figured you're the right person to ask: I'm growing my coaching book at Lushin and would love intros to any leaders you know who are frustrated with their sales team's results. I'll make it easy — short blurb you can forward. Would be great to catch up too.</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">7.</span>Steve Ehinger — Enterprise AE, Snowflake</div>
+      <div class="meta">Aptera</div>
+      <span class="chip hot">🔥 Sales Coaching intent</span><span class="chip tie">Aptera</span>
+      <div class="why">Enterprise seller showing coaching intent — lives in your world and knows other reps/leaders.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Steve — Aptera hello, been too long. Enterprise sales at Snowflake — you're deep in the world I serve now. I'm coaching sales teams full-time at Lushin, and referrals from people who get it are gold. Anyone you know — a sales leader or owner frustrated with their team — you'd introduce me to? Quick blurb you can forward. Let's catch up soon.</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">8.</span>Eric Guroff — Founder &amp; CEO, Ratio PBC</div>
+      <div class="meta">Belmont</div>
+      <span class="chip sig">Founder/CEO</span><span class="chip tie">Belmont</span>
+      <div class="why">Founder in your Belmont circle — owner-to-owner intros carry weight.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Eric — Belmont hello, it's been too long. Congrats on Ratio PBC. I'm growing my coaching practice at Lushin, and intros from people I trust are everything. Anyone in your world — a founder or sales leader frustrated with their team's results — you'd be comfortable connecting me with? Happy to send a blurb you can forward. Let's catch up regardless.</div>
+    </div></div>
+  </div>
+
+  <div class="card hot" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">9.</span>Eric Averitt — Business Development Lead, Centric Consulting</div>
+      <div class="meta">Aptera</div>
+      <span class="chip hot">🔥 Sales Mgmt + Training intent</span><span class="chip tie">Aptera</span>
+      <div class="why">A BD lead (natural connector) at a consultancy, showing training intent himself. Replaces Andrew Spikes.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Eric — Aptera hello, been too long. You're leading business development at Centric now — right in the world I serve. I'm coaching sales teams full-time at Lushin, and referrals from people who know my work are gold. Anyone in your network — a sales leader or owner frustrated with their team's numbers — you'd introduce me to? Quick blurb you can forward. Let's catch up soon.</div>
+    </div></div>
+  </div>
+
+  <div class="card" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">10.</span>Jim Crump — Founder &amp; CEO, JCrump &amp; Associates</div>
+      <div class="meta">LinkedSelling</div>
+      <span class="chip sig">Founder/CEO</span><span class="chip tie">LinkedSelling</span>
+      <div class="why">Founder from your LinkedSelling orbit — owner-to-owner intros carry weight. Replaces Nick Bouras.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Jim — going back to the LinkedSelling orbit! Hope JCrump &amp; Associates is thriving. I'm growing my coaching practice at Lushin, and intros from people who know me are everything. Anyone in your world — a business owner or sales leader who needs what I do — you'd feel good connecting me with? I'll send a blurb you can forward. Would love to reconnect too.</div>
+    </div></div>
+  </div>
+
+  <div class="card hot" data-item>
+    <div class="row"><input type="checkbox"><div>
+      <div class="who"><span class="rank">11.</span>Kate Bourland — Digital Marketing Consultant</div>
+      <div class="meta">LinkedSelling</div>
+      <span class="chip hot">🔥 Sales Coaching intent</span><span class="chip tie">LinkedSelling</span>
+      <div class="why">A consultant from your LinkedSelling days showing coaching intent — plugged into owners who need what you do. Replaces Meredith Eisenberg.</div>
+      <div class="msgbox"><button class="copy">Copy</button>Kate — from the LinkedSelling days! Hope the consulting's going great. I'm coaching sales teams full-time at Lushin now, and the best clients come through people who know my work. Anyone in your network — an owner or sales leader frustrated with their team's results — you'd feel good introducing me to? I'll make it easy with a quick blurb. Let's catch up soon.</div>
+    </div></div>
+  </div>
+
+  <div class="card" style="text-align:center;background:none;border:none;box-shadow:none;">
+    <button class="reset" onclick="resetAll()">Reset checkboxes</button>
+  </div>
+
+  <footer>Built from your AP WIM (6/22), the "NEW SALE" emails in your LinkedSelling mailbox, and your ZoomInfo intent + tag data. Every name is swappable.</footer>
+</div>
+
+<script>
+  const KEY = "ap-gameplan-checks-v2";
+  const boxes = [...document.querySelectorAll('[data-item] input[type=checkbox]')];
+  function save(){ localStorage.setItem(KEY, JSON.stringify(boxes.map(b=>b.checked))); }
+  function load(){ try{ const s=JSON.parse(localStorage.getItem(KEY)||"[]"); boxes.forEach((b,i)=>b.checked=!!s[i]); }catch(e){} }
+  function refresh(){
+    const done = boxes.filter(b=>b.checked).length;
+    const pct = Math.min(100, Math.round(done/10*100));
+    document.getElementById('fill').style.width = pct+"%";
+    document.getElementById('pctnum').textContent = pct;
+    document.getElementById('left').textContent = done;
+    boxes.forEach(b=>b.closest('[data-item]').classList.toggle('done', b.checked));
+  }
+  boxes.forEach(b=>b.addEventListener('change',()=>{save();refresh();}));
+  window.resetAll=function(){ boxes.forEach(b=>b.checked=false); save(); refresh(); };
+  document.querySelectorAll('.copy').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const txt = btn.parentNode.textContent.replace('Copy','').trim();
+      navigator.clipboard.writeText(txt).then(()=>{
+        btn.textContent='Copied ✓'; btn.classList.add('copied');
+        setTimeout(()=>{btn.textContent='Copy';btn.classList.remove('copied');},1500);
+      });
+    });
+  });
+  load(); refresh();
+</script>
+</body>
+</html>
